@@ -1,0 +1,17 @@
+[
+    cxx_test(
+        name = case,
+        srcs = ["//:source[{}]".format(case)],
+        header_namespace = "",
+        headers = {"quirks.h": "//:source[quirks]"},
+        preprocessor_flags = ["-DBROWSER_TESTS"],
+        deps = ["//:sodium"],
+    )
+    for case in ["sodium_version", "codecs", "codecs2", "codecs3"]
+]
+
+cxx_test(
+    name = "smoke",
+    srcs = ["consumer.cc"],
+    deps = ["//:sodium"],
+)

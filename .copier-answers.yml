@@ -1,0 +1,10 @@
+# Changes here affect how Copier updates this project.
+_src_path: ../port-starter
+library_name: sodium
+owner: buckmod
+package_name: libsodium
+public_header: sodium.h
+sha256: 7a43b97568d3a6b6dbfe1ccef8f13a7a0a04d8ec06499c0353014d5bfe47adf4
+strip_prefix: libsodium-1.0.23
+url: https://download.libsodium.org/libsodium/releases/libsodium-1.0.23.tar.gz
+version: 1.0.23.1
